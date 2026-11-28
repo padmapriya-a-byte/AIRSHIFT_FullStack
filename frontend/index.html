@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIRSHIFT — Environmental Intelligence</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brandmark">A<span>↗</span></div><div><b>AIRSHIFT</b><small>ENVIRONMENTAL INTELLIGENCE</small></div><button class="collapse" id="collapse" aria-label="Collapse sidebar">‹</button></div>
+  <div class="workspace"><span class="live-dot"></span> DEMO WORKSPACE <span class="chev">⌄</span></div>
+  <div class="nav-label">WORKSPACE</div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="overview"><span class="ico">◫</span><span>Overview</span><kbd>01</kbd></button>
+    <button class="nav-item" data-page="personal"><span class="ico">◎</span><span>My Intelligence</span></button>
+    <button class="nav-item" data-page="family"><span class="ico">♧</span><span>Family Intelligence</span><span class="badge">3</span></button>
+    <button class="nav-item" data-page="journeys"><span class="ico">⌁</span><span>Journey Intelligence</span></button>
+    <button class="nav-item" data-page="environment"><span class="ico">◉</span><span>Live Environment</span></button>
+    <button class="nav-item" data-page="weather"><span class="ico">☼</span><span>Weather Intelligence</span></button>
+    <button class="nav-item" data-page="scenario"><span class="ico">⌘</span><span>Scenario Lab</span><span class="new">NEW</span></button>
+    <button class="nav-item" data-page="patterns"><span class="ico">⌁</span><span>Pattern Discovery</span></button>
+    <button class="nav-item" data-page="twin"><span class="ico">◇</span><span>Environmental Twin</span></button>
+    <button class="nav-item" data-page="community"><span class="ico">▤</span><span>Community Intel</span></button>
+    <button class="nav-item" data-page="reports"><span class="ico">▧</span><span>Reports & Insights</span></button>
+  </nav>
+  <div class="sidebar-bottom"><button class="nav-item" data-page="settings"><span class="ico">⚙</span><span>Settings & Privacy</span></button><div class="user-card"><div class="avatar">P</div><div><b>Demo User</b><small>Personal workspace</small></div><span class="dots">•••</span></div></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="crumb"><span>Workspace</span><span class="slash">/</span><b id="crumb">Overview</b></div><div class="top-actions"><div class="api-status" id="apiStatus"><span class="status-dot"></span> API checking</div><div class="location">⌖ <span>Vellore, Tamil Nadu</span><i>DEMO</i></div><button class="iconbtn" title="Notifications">♧<span class="notify"></span></button><div class="top-avatar">P</div></div></header>
+<div class="content">
+<div class="page-heading"><div><div class="eyebrow"><span class="live-dot"></span> ENVIRONMENTAL DECISION SYSTEM</div><h1 id="title">Your environment, <em>in perspective.</em></h1><p id="subtitle">A connected view of environmental conditions, daily context, and informed choices.</p></div><div class="heading-actions"><button class="btn ghost" id="refresh">↻ Refresh view</button><button class="btn primary" data-goto="scenario">＋ Explore a scenario</button></div></div>
+<div class="notice"><span>ⓘ</span><div><b>Prototype workspace</b><p>Displayed values and map elements are illustrative demo data—not live sensor readings, forecasts, medical advice, or verified exposure measurements.</p></div><button id="dismiss">×</button></div>
+<section id="page-content"></section>
+<footer><span>AIRSHIFT <b>•</b> Environmental Intelligence</span><span>Prototype · Data transparency enabled</span></footer>
+</div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script><script src="api.js"></script>
+</body></html>
